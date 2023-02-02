@@ -1,5 +1,3 @@
-# FAQ
-
 ## About the project
 
 - What is DMRHub?
