@@ -2,6 +2,10 @@ DMRHub embeds the [RadioID.net](https://radioid.net) DMR repeater and user datab
 
 These databases are automatically updated in memory on server startup and every day at midnight UTC if internet is available.
 
+The users database is used to validate user registration and that callsigns match, and in the future provide details for unregistered DMR users in lastheard. 
+
+The repeaters database is used to validate 6-digit repeater IDs for validity and ownership.
+
 In the future, site administrators will be able to view the current date of the databases and optionally update them on the fly. 
 
 ## Using Custom Databases
