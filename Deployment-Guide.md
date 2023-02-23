@@ -90,6 +90,10 @@ sudo groupadd --system dmrhub
 sudo useradd --home-dir /etc/dmrhub --no-create-home --no-user-group --system --shell /sbin/nologin dmrhub
 sudo chown dmrhub:dmrhub /etc/dmrhub
 sudo chmod 770 /etc/dmrhub
+
+sudo mkdir /var/log/DMRHub
+sudo chown dmrhub:dmrhub /var/log/DMRHub
+sudo chmod 755 /var/log/DMRHub
 ```
 
 ##### Place DMRHub configuration environment variables
@@ -129,4 +133,6 @@ sudo systemctl enable --now dmrhub.service
 
 ##### Viewing logs
 
-Logs can be viewed with `journalctl -f -u dmrhub.service`
+Error can be viewed with `journalctl -f -u dmrhub.service` or via `/var/log/DMRHub/DMRHub.error.log`
+
+Access logs can be viewed at `/var/log/DMRHub/DMRHub.access.log`
