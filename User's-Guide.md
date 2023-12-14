@@ -2,7 +2,7 @@ This document will use `<siteurl.com>` as a placeholder for the URL of the targe
 
 ## It can be pretty?
 
-By default, DMRHub ships with Material Dark Compact Indigo as the theme. Click the pallete icon on the right side of the page to open up a theming panel that will allow you to chose your look and feel. This is saved to the browser's local storage, not account-wide.
+By default, DMRHub ships with Material Dark Compact Indigo as the theme. Click the palette icon on the right side of the page to open up a theming panel that will allow you to chose your look and feel. This is saved to the browser's local storage, not account-wide.
 
 ## The Home Page
 
